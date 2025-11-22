@@ -1,0 +1,13 @@
+D:\deploymentdemoproject\DemoSite\publish\DemoSite.exe
+D:\deploymentdemoproject\DemoSite\publish\publish\web.config
+D:\deploymentdemoproject\DemoSite\publish\appsettings.Development.json
+D:\deploymentdemoproject\DemoSite\publish\appsettings.json
+D:\deploymentdemoproject\DemoSite\publish\publish\appsettings.Development.json
+D:\deploymentdemoproject\DemoSite\publish\publish\appsettings.json
+D:\deploymentdemoproject\DemoSite\publish\publish\DemoSite.deps.json
+D:\deploymentdemoproject\DemoSite\publish\publish\DemoSite.runtimeconfig.json
+D:\deploymentdemoproject\DemoSite\publish\publish\DemoSite.staticwebassets.endpoints.json
+D:\deploymentdemoproject\DemoSite\publish\DemoSite.dll
+D:\deploymentdemoproject\DemoSite\publish\DemoSite.deps.json
+D:\deploymentdemoproject\DemoSite\publish\DemoSite.runtimeconfig.json
+D:\deploymentdemoproject\DemoSite\publish\DemoSite.pdb
